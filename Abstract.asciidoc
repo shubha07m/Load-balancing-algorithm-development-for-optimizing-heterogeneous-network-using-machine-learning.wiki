@@ -1,0 +1,14 @@
+In this paper, we propose a supervised-learning-based spatial performance prediction
+(SLPP) framework for next-generation heterogeneous communication networks
+(HCNs). Adaptive asset placement, dynamic resource allocation, and load balancing
+are critical network functions in an HCN to ensure seamless network management
+and enhance service quality. Although many existing systems use measurement data
+to react to network performance changes, it is highly beneficial to perform accurately
+performance prediction for different systems to support various network functions.
+Recent advancements in complex statistical algorithms and computational efficiency
+have made machine-learning ubiquitous for accurate data-based prediction. A robust
+network performance prediction framework for optimizing performance and
+resource utilization through a linear discriminant analysis-based prediction approach
+has been proposed in this paper. Comparison results with different machine-learning
+techniques on real-world data demonstrate that SLPP provides superior accuracy and
+computational efficiency for both stationary and mobile user conditions.
